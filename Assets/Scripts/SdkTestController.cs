@@ -371,7 +371,8 @@ public sealed class SdkTestController : MonoBehaviour
         CanvasScaler scaler = canvasObject.GetComponent<CanvasScaler>();
         scaler.uiScaleMode = CanvasScaler.ScaleMode.ScaleWithScreenSize;
         scaler.referenceResolution = new Vector2(1080, 1920);
-        scaler.matchWidthOrHeight = 0.5f;
+        // Portrait phones differ in height, not width: scale by width so both button columns always fit.
+        scaler.matchWidthOrHeight = 0f;
 
         RectTransform background = NewRect("Background", canvasObject.transform);
         Stretch(background, Vector2.zero, Vector2.one);

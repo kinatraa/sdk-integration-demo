@@ -92,8 +92,19 @@ A Play Mode run pressed every button in the Unity Editor, closing each ad the wa
 The Android APK (IL2CPP, ARM64) builds. During the build the AppLovin plugin logs one expected error: its Quality
 Service needs the SDK key.
 
-**Not verified on a device yet:** run the APK and follow "How to test". IAP on a device needs Google Play Console; MAX
-on a device needs an AppLovin account.
+### On a device (Pixel 8a, Android 17)
+
+| SDK | Result, from the app's log (`adb logcat`) and the screen |
+|---|---|
+| Firebase Analytics | `demo_opened` and `demo_button` uploaded in DebugView mode, Google Analytics answered HTTP 204. |
+| Firebase Crashlytics | Non-fatal exception and native crash (SIGSEGV) sent on the next launch, Crashlytics answered HTTP 200. |
+| Firebase Remote Config | The value published in the console (`welcome_message`) is shown after fetch. |
+| AdMob | Interstitial, rewarded and app open loaded at startup; Google's interstitial test ad shown and closed, paid event received. |
+| IAP | Store unavailable: the products are not in Google Play Console (no Play Console account). |
+| AppLovin MAX | Not started: no AppLovin SDK key or ad units. |
+
+Analytics and Crashlytics send nothing from the Unity Editor: Firebase runs them only on Android and iOS (Firebase's
+desktop support covers Remote Config but not these two). Test them on a device.
 
 On Android, Restore does nothing: Google Play returns owned items by itself when the store connects. The Restore
 button is for Apple's App Store.
