@@ -1,0 +1,16 @@
+{
+    "name": "kinatraa.AppLovinMax.Samples.BasicUsage",
+    "rootNamespace": "kinatraa.AppLovinMax.Samples",
+    "references": [
+        "kinatraa.AppLovinMax"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": false,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

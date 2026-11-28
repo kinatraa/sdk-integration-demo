@@ -1,0 +1,16 @@
+{
+    "name": "kinatraa.Firebase.Samples.BasicUsage",
+    "rootNamespace": "kinatraa.Firebase.Samples",
+    "references": [
+        "kinatraa.Firebase"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": false,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

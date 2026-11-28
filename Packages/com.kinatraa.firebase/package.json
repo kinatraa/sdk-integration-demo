@@ -1,0 +1,29 @@
+{
+  "name": "com.kinatraa.firebase",
+  "version": "0.1.1",
+  "displayName": "kinatraa Firebase",
+  "description": "A small, safe API over the Firebase Unity SDK for Analytics, Crashlytics and Remote Config: one Init that checks Google Play services, calls made before it are queued, event names checked against Firebase's rules, typed Remote Config values with defaults and real-time updates. Each product works only when its official Firebase SDK is installed; no Firebase files are bundled, and the Editor and builds without the SDK log calls instead.",
+  "unity": "2022.3",
+  "author": {
+    "name": "kinatraa",
+    "url": "https://github.com/kinatraa"
+  },
+  "license": "MIT",
+  "documentationUrl": "https://github.com/kinatraa/com.kinatraa.firebase/blob/main/Documentation~/GettingStarted.md",
+  "changelogUrl": "https://github.com/kinatraa/com.kinatraa.firebase/blob/main/CHANGELOG.md",
+  "licensesUrl": "https://github.com/kinatraa/com.kinatraa.firebase/blob/main/LICENSE",
+  "keywords": [
+    "firebase",
+    "analytics",
+    "crashlytics",
+    "remote-config",
+    "mobile"
+  ],
+  "samples": [
+    {
+      "displayName": "Basic Usage",
+      "description": "A script that initializes Firebase, logs events, reports to Crashlytics and reads Remote Config values.",
+      "path": "Samples~/BasicUsage"
+    }
+  ]
+}

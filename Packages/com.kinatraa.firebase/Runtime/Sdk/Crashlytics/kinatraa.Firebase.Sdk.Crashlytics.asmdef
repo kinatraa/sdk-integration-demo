@@ -1,0 +1,18 @@
+{
+    "name": "kinatraa.Firebase.Sdk.Crashlytics",
+    "rootNamespace": "kinatraa.Firebase.Sdk",
+    "references": [
+        "kinatraa.Firebase"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": false,
+    "defineConstraints": [
+        "KINATRAA_FIREBASE_APP", "KINATRAA_FIREBASE_CRASHLYTICS"
+    ],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

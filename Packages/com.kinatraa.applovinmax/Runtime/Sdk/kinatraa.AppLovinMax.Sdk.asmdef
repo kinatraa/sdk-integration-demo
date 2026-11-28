@@ -1,0 +1,19 @@
+{
+    "name": "kinatraa.AppLovinMax.Sdk",
+    "rootNamespace": "kinatraa.AppLovinMax.Sdk",
+    "references": [
+        "kinatraa.AppLovinMax",
+        "MaxSdk.Scripts"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": false,
+    "defineConstraints": [
+        "KINATRAA_APPLOVINMAX"
+    ],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

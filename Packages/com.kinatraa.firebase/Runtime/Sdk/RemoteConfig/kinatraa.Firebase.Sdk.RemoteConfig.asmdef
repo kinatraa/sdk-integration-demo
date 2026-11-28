@@ -1,0 +1,18 @@
+{
+    "name": "kinatraa.Firebase.Sdk.RemoteConfig",
+    "rootNamespace": "kinatraa.Firebase.Sdk",
+    "references": [
+        "kinatraa.Firebase"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": false,
+    "defineConstraints": [
+        "KINATRAA_FIREBASE_APP", "KINATRAA_FIREBASE_REMOTECONFIG"
+    ],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

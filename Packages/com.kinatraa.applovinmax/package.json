@@ -1,0 +1,33 @@
+{
+  "name": "com.kinatraa.applovinmax",
+  "version": "0.1.1",
+  "displayName": "kinatraa AppLovin MAX",
+  "description": "A small, safe API over the AppLovin MAX Unity plugin: interstitial, rewarded, app open and banner ads, loaded ahead and reloaded after each show and after failures (with AppLovin's recommended growing delay); one full-screen ad at a time with AdStarted/AdEnded events to mute and pause; impression revenue events. Works only when the official AppLovin MAX plugin is installed (not bundled); ads are simulated in the Editor without it.",
+  "unity": "2022.3",
+  "author": {
+    "name": "kinatraa",
+    "url": "https://github.com/kinatraa"
+  },
+  "license": "MIT",
+  "documentationUrl": "https://github.com/kinatraa/com.kinatraa.applovinmax/blob/main/Documentation~/GettingStarted.md",
+  "changelogUrl": "https://github.com/kinatraa/com.kinatraa.applovinmax/blob/main/CHANGELOG.md",
+  "licensesUrl": "https://github.com/kinatraa/com.kinatraa.applovinmax/blob/main/LICENSE",
+  "keywords": [
+    "applovin",
+    "max",
+    "ads",
+    "mediation",
+    "interstitial",
+    "rewarded",
+    "banner",
+    "app-open",
+    "monetization"
+  ],
+  "samples": [
+    {
+      "displayName": "Basic Usage",
+      "description": "A script with buttons for interstitial, rewarded, app open and banner ads.",
+      "path": "Samples~/BasicUsage"
+    }
+  ]
+}

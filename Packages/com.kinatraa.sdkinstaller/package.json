@@ -1,0 +1,24 @@
+{
+  "name": "com.kinatraa.sdkinstaller",
+  "version": "0.1.2",
+  "displayName": "kinatraa SDK Installer",
+  "description": "Editor-only installer for the third-party SDKs the kinatraa Firebase, In-App Purchase, AdMob and AppLovin MAX packages need. It detects the kinatraa packages in the project, installs or updates Firebase, Unity IAP, Google Mobile Ads, AppLovin MAX, EDM4U and uGUI from their official sources through Packages/manifest.json, reuses compatible versions, keeps a single EDM4U, and reports missing configuration (Firebase config files, Gradle templates, AdMob app IDs, the AppLovin SDK key). No third-party files are bundled.",
+  "unity": "2022.3",
+  "author": {
+    "name": "kinatraa",
+    "url": "https://github.com/kinatraa"
+  },
+  "license": "MIT",
+  "documentationUrl": "https://github.com/kinatraa/com.kinatraa.sdkinstaller/blob/main/Documentation~/GettingStarted.md",
+  "changelogUrl": "https://github.com/kinatraa/com.kinatraa.sdkinstaller/blob/main/CHANGELOG.md",
+  "licensesUrl": "https://github.com/kinatraa/com.kinatraa.sdkinstaller/blob/main/LICENSE",
+  "keywords": [
+    "installer",
+    "dependencies",
+    "firebase",
+    "iap",
+    "admob",
+    "applovin",
+    "mobile"
+  ]
+}

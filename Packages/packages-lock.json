@@ -59,41 +59,36 @@
       }
     },
     "com.kinatraa.admob": {
-      "version": "https://github.com/kinatraa/com.kinatraa.admob.git#0.1.2",
+      "version": "file:com.kinatraa.admob",
       "depth": 0,
-      "source": "git",
-      "dependencies": {},
-      "hash": "ac6c6126ae811b12e365243e3c135d8ab42e0c00"
+      "source": "embedded",
+      "dependencies": {}
     },
     "com.kinatraa.applovinmax": {
-      "version": "https://github.com/kinatraa/com.kinatraa.applovinmax.git#0.1.1",
+      "version": "file:com.kinatraa.applovinmax",
       "depth": 0,
-      "source": "git",
-      "dependencies": {},
-      "hash": "0a0e2456121b83a5a1ce983d735cab64bfa766bc"
+      "source": "embedded",
+      "dependencies": {}
     },
     "com.kinatraa.firebase": {
-      "version": "https://github.com/kinatraa/com.kinatraa.firebase.git#0.1.1",
+      "version": "file:com.kinatraa.firebase",
       "depth": 0,
-      "source": "git",
-      "dependencies": {},
-      "hash": "749a49d04de0c3444b28f288d782a1bb016caff2"
+      "source": "embedded",
+      "dependencies": {}
     },
     "com.kinatraa.inapppurchase": {
-      "version": "https://github.com/kinatraa/com.kinatraa.inapppurchase.git#0.1.0",
+      "version": "file:com.kinatraa.inapppurchase",
       "depth": 0,
-      "source": "git",
+      "source": "embedded",
       "dependencies": {
         "com.unity.purchasing": "5.5.0"
-      },
-      "hash": "53d08fdbd8d133077ecf5cf8f1e190caf45a122c"
+      }
     },
     "com.kinatraa.sdkinstaller": {
-      "version": "https://github.com/kinatraa/com.kinatraa.sdkinstaller.git#0.1.2",
+      "version": "file:com.kinatraa.sdkinstaller",
       "depth": 0,
-      "source": "git",
-      "dependencies": {},
-      "hash": "419d81ada202cf7fd4f34bbdf11b33c7740950cd"
+      "source": "embedded",
+      "dependencies": {}
     },
     "com.unity.ai.navigation": {
       "version": "2.0.12",

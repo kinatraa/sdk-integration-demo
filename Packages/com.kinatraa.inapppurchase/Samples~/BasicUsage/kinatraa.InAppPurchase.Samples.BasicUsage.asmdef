@@ -1,0 +1,17 @@
+{
+    "name": "kinatraa.InAppPurchase.Samples.BasicUsage",
+    "rootNamespace": "kinatraa.InAppPurchase.Samples",
+    "references": [
+        "kinatraa.InAppPurchase",
+        "Unity.Purchasing"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": false,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

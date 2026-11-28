@@ -1,0 +1,33 @@
+{
+  "name": "com.kinatraa.inapppurchase",
+  "version": "0.1.0",
+  "displayName": "kinatraa In-App Purchase",
+  "description": "A small, safe API over Unity IAP 5 (PurchasingController) for Google Play and the App Store: product catalog in code, buy with one callback, a Purchased event that grants content before the purchase is confirmed (so nothing is lost if the game crashes), restore, ownership and entitlement checks, localized prices.",
+  "unity": "2022.3",
+  "dependencies": {
+    "com.unity.purchasing": "5.5.0"
+  },
+  "author": {
+    "name": "kinatraa",
+    "url": "https://github.com/kinatraa"
+  },
+  "license": "MIT",
+  "documentationUrl": "https://github.com/kinatraa/com.kinatraa.inapppurchase/blob/main/Documentation~/GettingStarted.md",
+  "changelogUrl": "https://github.com/kinatraa/com.kinatraa.inapppurchase/blob/main/CHANGELOG.md",
+  "licensesUrl": "https://github.com/kinatraa/com.kinatraa.inapppurchase/blob/main/LICENSE",
+  "keywords": [
+    "iap",
+    "in-app-purchase",
+    "purchasing",
+    "google-play",
+    "app-store",
+    "monetization"
+  ],
+  "samples": [
+    {
+      "displayName": "Basic Usage",
+      "description": "A script with buttons to buy a consumable, a non-consumable and a subscription, restore purchases and show prices.",
+      "path": "Samples~/BasicUsage"
+    }
+  ]
+}

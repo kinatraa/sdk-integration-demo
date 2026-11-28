@@ -1,0 +1,25 @@
+{
+    "name": "kinatraa.AdMob.Tests.Editor",
+    "rootNamespace": "kinatraa.AdMob.Tests",
+    "references": [
+        "kinatraa.AdMob",
+        "kinatraa.AdMob.Editor",
+        "UnityEngine.TestRunner",
+        "UnityEditor.TestRunner"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": true,
+    "precompiledReferences": [
+        "nunit.framework.dll"
+    ],
+    "autoReferenced": false,
+    "defineConstraints": [
+        "UNITY_INCLUDE_TESTS"
+    ],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

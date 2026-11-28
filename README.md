@@ -26,6 +26,9 @@ The SDKs are used through small wrapper packages (`com.kinatraa.firebase` 0.1.1,
 confirmation rules. `com.kinatraa.sdkinstaller` (Tools > kinatraa > SDK Installer) installed the SDKs and checks the
 configuration.
 
+All five are embedded in `Packages/` (their source at the versions above), so the project opens without access to any
+other repository. The SDK integration code is in `Packages/com.kinatraa.*/Runtime`.
+
 ## Configuration
 
 | SDK | Setting | Value |
