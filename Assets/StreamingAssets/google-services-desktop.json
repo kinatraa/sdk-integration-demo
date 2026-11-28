@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1011577992145",
+    "project_id": "sdk-integration-demo",
+    "storage_bucket": "sdk-integration-demo.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1011577992145:android:59bcb590b414eccd3726f0",
+        "android_client_info": {
+          "package_name": "com.kinatraa.sdkintegrationdemo"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDoiq9iD7lm0P6nLhB2VrrRjc_bKHSY0rE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
